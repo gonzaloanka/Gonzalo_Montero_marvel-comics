@@ -26,3 +26,5 @@ npm start
 ```
 
 Hace falta tener claves de [Marvel Developer](https://developer.marvel.com/) y ponerlas en `src/marvelApi.js`.
+
+Es un proyecto de 2024, así que puede que la API de Marvel ya no responda igual que entonces.
